@@ -11,6 +11,15 @@ const projects = [
     image: "/projects/rubicomImagen.jpg",
   },
   {
+    title: "Transmiti tu foto — Proyecto final",
+    description:
+    "Aplicación web para eventos que permite subir fotografías mediante códigos QR, moderarlas desde un panel administrativo y proyectarlas automáticamente en una pantalla.",
+    tech: ["React", "JavaScript", "Tailwind CSS", "Python", "FastAPI", "PostgreSQL", "Supabase", "Cloudinary"],
+    type: "Proyecto académico a pedido",
+    href: "https://github.com/camilasanchezvt/TransmitiTuFoto",
+    image: "/projects/transmiti-tu-foto.png",
+},
+  {
     title: "Sistema de gestión base — PHP",
     description:
       "Sistema de gestión desarrollado en PHP puro con autenticación, control de permisos por roles y almacenamiento en JSON. Diseñado con arquitectura modular y preparado para futuras expansiones.",
@@ -27,7 +36,7 @@ const projects = [
     type: "Proyecto a pedido",
     href: "https://portafolio-maria-teresa.vercel.app/",
     image: "/projects/teresaLanding.png",
-},
+  }, 
   {
     title: "Sistema de gestión hotelera — C#",
     description:
@@ -37,15 +46,7 @@ const projects = [
     href: "https://github.com/valentina1610/Hotel-System",
     image: "/projects/hotel.system.jpg",
   },
-  {
-    title: "CRUD de estudiantes — Angular",
-    description:
-      "Aplicación web en Angular que permite gestionar estudiantes mediante operaciones CRUD (crear, leer, actualizar y eliminar) consumiendo una API REST.",
-    tech: ["Angular", "TypeScript", "HTML5", "Tailwind CSS"],
-    type: "Proyecto académico",
-    href: "https://github.com/valentina1610/CRUD-Estudiantes-Angular",
-    image: "/projects/crudEstudiantesImagen.jpg",
-  },
+
 ];
 
 function Projects() {

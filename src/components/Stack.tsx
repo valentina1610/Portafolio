@@ -1,22 +1,46 @@
 const categories = [
   {
     label: "Frontend",
-    techs: ["JavaScript", "TypeScript", "HTML5 / CSS3", "React", "Angular", "Tailwind CSS", "Bootstrap"],
+    techs: [
+      "JavaScript",
+      "TypeScript",
+      "HTML5 / CSS3",
+      "React",
+      "Angular",
+      "Vite",
+      "Tailwind CSS",
+      "Bootstrap",
+    ],
   },
   {
     label: "Backend",
-    techs: ["PHP", "C#", ".NET", "Java"],
+    techs: [
+      "PHP",
+      "Python",
+      "FastAPI",
+      "C#",
+      ".NET",
+      "Java",
+    ],
   },
   {
     label: "Base de datos",
-    techs: ["MySQL"],
+    techs: [
+      "MySQL",
+      "PostgreSQL",
+    ],
   },
   {
-    label: "Herramientas",
-    techs: ["Git", "GitHub"],
+    label: "Herramientas y servicios",
+    techs: [
+      "Git",
+      "GitHub",
+      "Supabase",
+      "Cloudinary",
+      "Render",
+    ],
   },
 ];
-
 function Stack() {
   return (
     <section

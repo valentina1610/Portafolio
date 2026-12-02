@@ -18,7 +18,7 @@ function About() {
           </h2>
         </div>
         <p className="max-w-xl text-base leading-8 text-[var(--color-muted)]">
-          Soy estudiante de Desarrollo de Software con enfoque fullstack — disfruto tanto de construir la lógica del backend como de cuidar cada detalle del frontend. Me interesa entender el sistema completo y crear productos que funcionen bien por dentro y se vean bien por fuera.
+          Soy Técnica Superior en Desarrollo de Software, con conocimientos en desarrollo frontend y backend. Me interesa crear aplicaciones funcionales, diseñar interfaces intuitivas y desarrollar soluciones que respondan a necesidades reales.
         </p>
       </div>
 

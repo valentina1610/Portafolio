@@ -22,7 +22,7 @@ function Hero() {
           </h1>
 
           <h2 className="mt-4 text-xl sm:text-2xl lg:text-3xl font-semibold text-white">
-            Desarrolladora web Fullstack
+            Desarrolladora de Software Junior | Full Stack
           </h2>
 
           <p className="mt-4 max-w-2xl text-sm sm:text-base leading-7 text-[var(--color-muted)]">
@@ -44,7 +44,7 @@ function Hero() {
               Contacto profesional
             </a>
             <a
-              href="/ValentinaOlmos_CV_2026.pdf"
+              href="/Cv - Valentina Olmos.pdf"
               download
               className="rounded-full border border-pink-300/25 bg-pink-400/10 px-6 py-3 text-center text-sm font-semibold text-pink-100 transition hover:bg-pink-400/20"
             >
@@ -69,11 +69,11 @@ function Hero() {
             <ul className="space-y-2 text-sm text-[var(--color-muted)]">
               <li className="flex items-center gap-2">
                 <span className="text-pink-400">→</span>
-                Tec. en Desarrollo de Software (IDRA, 2026)
+                Técnica Superior en Desarrollo de Software (IDRA, graduada en 2026).
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-pink-400">→</span>
-                Construyendo proyectos reales.
+                Desarrollando proyectos personales y ampliando mis conocimientos.
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-pink-400">→</span>
@@ -85,7 +85,7 @@ function Hero() {
           <div className="rounded-[1.5rem] border border-white/10 bg-white/4 p-4">
             <p className="text-xs uppercase tracking-widest text-pink-200/60 mb-2">Buscando</p>
             <p className="text-sm text-white/90 leading-6">
-              Un primer rol donde pueda aportar, aprender en equipo y crecer como dev. 
+              Un primer puesto como desarrolladora de software donde pueda aportar, aprender en equipo y crecer. 
             </p>
           </div>
         </div>
